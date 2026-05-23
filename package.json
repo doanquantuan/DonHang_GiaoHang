@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/doanquantuan/DonHang_GiaoHang#readme",
   "devDependencies": {
-    "cypress": "^15.13.0"
+    "cypress": "^15.15.0"
   }
 }
